@@ -2,6 +2,7 @@
 
 # Compiled output
 /dist
+/dist_
 /tmp
 /out-tsc
 /bazel-out
@@ -10,6 +11,7 @@
 /node_modules
 npm-debug.log
 yarn-error.log
+pnpm-debug.log
 
 # IDEs and editors
 .idea/
@@ -41,3 +43,12 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log

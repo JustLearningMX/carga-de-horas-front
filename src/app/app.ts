@@ -1,12 +1,14 @@
-import { Component, signal } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { ThemeSelector } from './shared/components/theme-selector/theme-selector';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [RouterOutlet, ThemeSelector],
+  template: `
+    <router-outlet />
+    <app-theme-selector />
+  `,
 })
-export class App {
-  protected readonly title = signal('carga-de-horas-front');
-}
+export class App {}
